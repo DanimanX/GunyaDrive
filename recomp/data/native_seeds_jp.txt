@@ -1,0 +1,9 @@
+# Blast Wind (Sega Saturn, Japan T-1810G) native recompilation seed addresses.
+# Derived from runtime tracing and Ghidra analysis of 0KERNEL.BIN (0x06010000).
+# Contains only entry addresses, no game code or data.
+0x06010000
+0x06010840
+0x06020000
+0x0602083C
+0x06020A00
+0x06020ADC

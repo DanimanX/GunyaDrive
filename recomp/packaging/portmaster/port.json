@@ -1,0 +1,26 @@
+{
+    "version": 3,
+    "name": "gunyadrive.zip",
+    "items": [
+        "GunyaDrive.sh",
+        "gunyadrive/"
+    ],
+    "items_opt": [],
+    "attr": {
+        "title": "Blast Wind (GunyaDrive)",
+        "porter": ["DanimanX"],
+        "desc": "Blast Wind (Sega Saturn, Japan T-1810G) recompiled to run on Linux handhelds, with save states, audio remaster, and rebinding. Bring your own disc: put the .cue/.bin in ports/gunyadrive/disc/.",
+        "desc_md": null,
+        "inst": "Put your own Blast Wind (Japan/T-En, T-1810G) disc image (.cue + .bin) in ports/gunyadrive/disc/. A Saturn BIOS is optional (ports/gunyadrive/bios/saturn_bios.bin).",
+        "inst_md": null,
+        "genres": ["arcade", "shooter"],
+        "image": {},
+        "rtr": false,
+        "exp": false,
+        "runtime": [],
+        "reqs": [],
+        "arch": ["aarch64"],
+        "store": [],
+        "availability": "full"
+    }
+}

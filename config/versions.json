@@ -1,0 +1,44 @@
+{
+  "_comment": [
+    "Known disc versions of Blast Wind (Sega Saturn).",
+    "Hashes are of the boot executable as extracted from the ISO (0KERNEL.BIN),",
+    "loaded at 0x06010000 as specified in IP.BIN (0xF0 = 0x06010000).",
+    "They identify a build; they do not contain game data."
+  ],
+  "versions": {
+    "japan": {
+      "label": "Japan (Technosoft, 1997)",
+      "product": "T-1810G",
+      "maker": "SEGA TP    T-18",
+      "area_codes": "J",
+      "release_date": "19961210",
+      "version_field": "V1.003",
+      "iso_name": "0KERNEL.BIN",
+      "load_addr": "0x06010000",
+      "exec_size": 43484,
+      "exec_sha256": "812d2da3dc036faea20513cfd6ef50afecef59c7fb1b501acc03fc5dfe88ecbd",
+      "exec_crc32": "28638196",
+      "ip_sha256": "c3ddfdfadc054a7c7113974c46ab14147854f1ca49568b5f718d40b8e3277c6e",
+      "title_crc32": "8286a006",
+      "game_crc32": "e0a4e85e"
+    },
+    "english": {
+      "label": "English Translation (T-En by CF v1.0)",
+      "product": "T-1810G",
+      "maker": "SEGA TP    T-18",
+      "area_codes": "J",
+      "release_date": "19961210",
+      "version_field": "V1.003",
+      "iso_name": "0KERNEL.BIN",
+      "load_addr": "0x06010000",
+      "exec_size": 43484,
+      "exec_sha256": "812d2da3dc036faea20513cfd6ef50afecef59c7fb1b501acc03fc5dfe88ecbd",
+      "exec_crc32": "28638196",
+      "ip_sha256": "c3ddfdfadc054a7c7113974c46ab14147854f1ca49568b5f718d40b8e3277c6e",
+      "title_crc32": "cb41c338",
+      "game_crc32": "16c46b26",
+      "same_exec_as": "japan",
+      "note": "Only TITLE.BIN and GAME.BIN differ from the original Japan disc (English text patch)."
+    }
+  }
+}
