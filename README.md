@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png?v=2" alt="GunyaDrive — Blast Wind Decompilation & Recompilation" width="100%" />
+  <img src="assets/banner_90s.png" alt="GunyaDrive — Blast Wind Decompilation & Recompilation" width="100%" />
 
   # GunyaDrive
 
