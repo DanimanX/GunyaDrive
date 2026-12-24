@@ -8,6 +8,8 @@ built on the GunyaDrive decompilation in this repository.
 > (`0KERNEL.BIN`, crc32 `28638196`) and the English translation patch (`T-En by CF v1.0`,
 > which shares the exact same `0KERNEL.BIN` and modifies only `TITLE.BIN` and `GAME.BIN`).
 
+<p align="center"><img src="../assets/recomp_demo.gif" alt="Blast Wind running natively inside the 16:9 M2 ShotTriggers-style gadget bezel" width="720" /></p>
+
 ## Features & Enhancements
 
 - **Host & Display**: SDL3 desktop window (SDL2 handheld & Nintendo Switch options via `-DFH_SDL2=ON` + Turbo Switch Vulkan),

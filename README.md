@@ -17,6 +17,18 @@
 
 ---
 
+<div align="center">
+  <img src="assets/recomp_demo.gif" alt="GunyaDrive recomp: Blast Wind Stage 1 Iron Skyscraper combat inside the 16:9 M2 ShotTriggers-style gadget bezel" width="720" />
+
+  <sub>The native recomp (<a href="recomp/"><code>recomp/</code></a>) running Stage 1 (<em>"Iron Skyscraper"</em>) in real time inside the <strong>M2 ShotTriggers-style 16:9 functional gadget bezel</strong>.</sub>
+
+  <br/><br/>
+
+  <img src="assets/recomp_menu.gif" alt="GunyaDrive in-app configuration menu showing Text Language English (T-En)" width="540" />
+
+  <sub>In-app configuration menu (<code>VIDEO</code>, <code>AUDIO</code>, <code>BEZEL</code>, <code>INPUT</code>, <code>SYSTEM</code>) over live Stage 1 combat, including the <strong>Text Language: English (T-En) / Japanese (JP)</strong> switcher.</sub>
+</div>
+
 Static decompilation and native PC static recompilation workspace for **Blast Wind**
 on the **Sega Saturn** (Dual Hitachi SH-2, big-endian, 1997, Technosoft).
 
@@ -82,6 +94,10 @@ placed in `disc/` (or `baserom/english/` and `baserom/japan/`), GunyaDrive
 automatically selects the matching disc image.
 
 ## Functional 16:9 M2 ShotTriggers-Style Gadget Bezel
+
+<p align="center">
+  <img src="assets/bezel_m2_showcase.png" alt="GunyaDrive M2 ShotTriggers-style functional 16:9 gadget bezel during Blast Wind Stage 1 combat" width="820" />
+</p>
 
 `recomp/assets/bezel/gunyadrive_16x9.jpg` + `gunyadrive_16x9.ini` (procedurally
 generated at 2× supersampling by [`recomp/tools/gen_m2_bezel.py`](recomp/tools/gen_m2_bezel.py))
